@@ -1,0 +1,9 @@
+obligation_id,status,evidence_needed
+OB-001,required,"LVD Technical Documentation (Annex III), electrical safety test report, EU Declaration of Conformity (Article 15 / Annex IV), and CE marking (Article 16)."
+OB-002,required,Signed EU Declaration of Conformity (2014/35/EU Annex IV) retained for 10 years.
+OB-003,required,EMC assessment / test report (Annex II/III) and EU DoC coverage for 2014/30/EU.
+OB-004,required,RoHS material declarations / EN IEC 63000 technical documentation and EU DoC coverage.
+STD-EN IEC 61439-1,unavailable_standard,Voluntary harmonised standard EN IEC 61439-1 (linked to 2014/35/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing.
+STD-EN IEC 61439-2,unavailable_standard,Voluntary harmonised standard EN IEC 61439-2 (linked to 2014/35/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing.
+STD-EN 60204-1,unavailable_standard,Voluntary harmonised standard EN 60204-1 (linked to 2006/42/EC): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing.
+STD-EN IEC 61000-6-4,unavailable_standard,Voluntary harmonised standard EN IEC 61000-6-4 (linked to 2014/30/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing.
