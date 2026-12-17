@@ -8,10 +8,10 @@
 
 **Tech Stack:** Python 3.11+ (Docker `python:3.12-slim`), LangGraph, LangChain, `langchain-google-genai` (`gemini-2.5-flash`) + swappable adapter (`anthropic` / `mock`), official `mcp` Python SDK, FastAPI, Pydantic v2, HTTPX, LangSmith, pytest, Docker, Git/GitHub (`gh` CLI).
 
-**Spec:** [design.md](file:///C:/Users/CASIM%20TUGAY/.gemini/antigravity/brain/a726ccc7-ef83-413c-a64a-a71ed57db057/design.md)
+**Spec:** [2026-12-17-regulatory-compliance-agent-design.md](../specs/2026-12-17-regulatory-compliance-agent-design.md)
 
 ## Global Constraints
-- Repo path: independent git repository at `c:/Users/CASIM TUGAY/OneDrive/Desktop/DeepLearningAI_Kurs_Ozetleri/regulatory-compliance-agent/` pushed publicly to `casimtugay/regulatory-compliance-agent`.
+- Repo path: independent public git repository `Casimtugay/regulatory-compliance-agent`.
 - Free-tier operation: default LLM `gemini-2.5-flash` via `LLM_PROVIDER=gemini | anthropic | mock`; LangSmith free Developer plan.
 - Research loop bounds: max 3 research turns (max 2 retries), max 20 external HTTP requests (configurable), `20s` HTTP timeout, bounded backoff on `429/5xx`, local disk cache.
 - Zero-error compliance thresholds: `≥ 80%` min / `≥ 90%` target / `≥ 95%` stretch obligation precision & recall; `100%` sourced legal claims; `0` critical effective-date errors; `0` fabricated documents or paywalled standard clauses.

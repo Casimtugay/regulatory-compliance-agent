@@ -90,15 +90,15 @@ Proje aynı anda iki belgeyi eksiksiz karşılar:
 
 ## 5. Kararlaştırılan Teknik Seçimler ve Veri Sözleşmesi
 
-### Kullanıcının Onayladığı Kararlar
+### Temel Mimari Kararlar
 - **LLM:** Google Gemini `gemini-2.5-flash` (ücretsiz API) — değiştirilebilir adapter arkasında.
 - **Mimari:** Yaklaşım A (Hibrit deterministik çekirdek + 5 ajanlı LangGraph StateGraph).
 - **Şartname Birleşimi:** Ortak Proje Standardı + Bireysel Regulatory Compliance Agent şartnamesinin ikisini birden %100 karşılama.
 
-### Tasarım Kararları *(Geliştirici Önerisi — İtiraz Etmezsen Bu Şekilde Uygulanacak)*
+### Teknik Sözleşme Detayları
 
 1. **Repo Konumu ve Klasör Yapısı:**
-   - Bağımsız git reposu: `c:/Users/CASIM TUGAY/OneDrive/Desktop/DeepLearningAI_Kurs_Ozetleri/regulatory-compliance-agent/`.
+   - Bağımsız git reposu: `regulatory-compliance-agent/`.
    - Klasörler: `app/` (`main.py`, `graph.py`, `state.py`, `schemas.py`), `agents/` (`planner.py`, `researcher.py`, `specialist.py`, `evaluator.py`, `synthesizer.py`), `tools/` (`mcp_client.py`, `mcp_server.py`, `domain_tools.py`), `eval/` (`golden_tasks.json`, `eval_runner.py`, `metrics.py`), `fixtures/` (`snapshots/`, `manifest.json`), `outputs/`, `traces/`, `tests/`, `Dockerfile`, `pyproject.toml`, `.env.example`, `README.md`, `PLAN.md`, `EVALUATION.md`, `traceability.csv`, `CLAUDE_CODE_NOTES.md`.
 
 2. **`POST /research` Girdi/Çıktı Sözleşmesi ve Hata Sınırları:**
