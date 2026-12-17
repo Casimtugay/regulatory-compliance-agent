@@ -36,6 +36,8 @@ def _determine_status(
         return "partial"
     if scope == "incomplete" or errors:
         return "partial"
+    if mode == "live" and any(s.origin != "live" for s in sources):
+        return "partial"
     if any("fell back" in lim.lower() or "fallback" in lim.lower() for lim in limitations):
         return "partial"
     return "complete"
@@ -154,6 +156,7 @@ def synthesizer_node(state: ComplianceState, settings: Settings | None = None) -
             f"Run executed in '{mode}' mode without live EUR-Lex verification; overall status is marked 'partial'."
         )
         limitations = list(dict.fromkeys(limitations))
+    limitations = [cfg.redact_secrets(lim) for lim in limitations]
 
     status = _determine_status(mode, scope, sources, limitations, errors)
     completed_at = datetime.now(timezone.utc).isoformat()
@@ -203,7 +206,7 @@ def synthesizer_node(state: ComplianceState, settings: Settings | None = None) -
         limitations=limitations,
         run_log=run_log,
     )
-    report.markdown_report = _render_markdown(report, executive_summary)
+    report.markdown_report = cfg.redact_secrets(_render_markdown(report, executive_summary))
 
     return {
         "final_report": report.model_dump(),

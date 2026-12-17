@@ -35,7 +35,7 @@ Evaluated via `python -m eval.eval_runner --compare-reflection --mode offline --
 
 | Verification Check | Mode | Result | Evidence / Notes |
 |--------------------|------|--------|------------------|
-| Automated Test Suite (`pytest -v`) | Offline / Mock | **PASS** (`31/31`) | Covers `RC-01..RC-06`, `T01..T06`, MCP stdio round-trip, FastAPI contract, HTTP 202 fallback, and 10-scenario gold set. |
+| Automated Test Suite (`pytest -v`) | Offline / Mock | **PASS** (`38/38`) | Covers `RC-01..RC-06`, `T01..T06`, MCP stdio round-trip, FastAPI contract, HTTP 202 fallback, 7 review regression fixes, and 10-scenario gold set. |
 | European Commission Harmonised Standards Pages (`single-market-economy.ec.europa.eu`) | **Live** | **PASS** | `HTTP 200 OK` on LVD, EMC, and Machinery harmonised standards pages (`python -m app.cli --demo --mode live`). |
 | EUR-Lex HTML Endpoints (`eur-lex.europa.eu`) | **Live** | **PARTIAL** | Returned `HTTP 202 Accepted` (AWS WAF / anti-bot challenge); system detected non-200 response, fell back to verified local snapshots, logged explicit limitation, and reported `status: "partial"`. |
 | Live Gemini `2.5-flash` + LangSmith Trace Capture | **Live** | **BLOCKED (awaiting `.env` keys)** | `.env` keys not yet supplied by user; ready to run with `python -m app.cli --demo --mode live` once keys are added. |

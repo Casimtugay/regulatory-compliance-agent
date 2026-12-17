@@ -15,7 +15,6 @@ EU_ALIASES = {
     "avrupa birliği",
     "avrupa birligi",
     "eea",
-    "ce",
 }
 
 NON_EU_MARKETS = {
@@ -60,25 +59,31 @@ def _extract_from_question(question: str) -> ProductInput:
     v_type: str | None = None
 
     range_match = re.search(
-        r"(\d+(?:\.\d+)?)\s*[-–to]+\s*(\d+(?:\.\d+)?)\s*(?:v|volt|volts)\b(?:\s*(ac/dc|ac|dc))?",
+        r"(\d+(?:\.\d+)?)\s*[-–to]+\s*(\d+(?:\.\d+)?)\s*(?:v(?:ac/dc|ac|dc)\b|(?:v|volt|volts)\b(?:\s*(ac/dc|ac|dc)\b)?)",
         lower,
     )
     single_match = re.search(
-        r"(\d+(?:\.\d+)?)\s*(?:v|volt|volts)\b(?:\s*(ac/dc|ac|dc))?",
+        r"(\d+(?:\.\d+)?)\s*(?:v(ac/dc|ac|dc)\b|(?:v|volt|volts)\b(?:\s*(ac/dc|ac|dc)\b)?)",
         lower,
     )
 
     if range_match:
         v_min = float(range_match.group(1))
         v_max = float(range_match.group(2))
-        if range_match.group(3):
-            v_type = range_match.group(3).upper()
+        matched_str = range_match.group(0)
+        if "ac/dc" in matched_str:
+            v_type = "AC/DC"
+        elif "dc" in matched_str:
+            v_type = "DC"
+        elif "ac" in matched_str:
+            v_type = "AC"
     elif single_match:
         val = float(single_match.group(1))
         v_min = val
         v_max = val
-        if single_match.group(2):
-            v_type = single_match.group(2).upper()
+        unit_type = single_match.group(2) or single_match.group(3)
+        if unit_type:
+            v_type = unit_type.upper()
 
     if v_type is None and v_max is not None:
         if re.search(r"\bac/dc\b", lower):

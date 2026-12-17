@@ -23,13 +23,16 @@ async def _fetch_via_mcp(
     as_of: str,
     mode: str,
     settings: Settings,
+    initial_request_count: int = 0,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str], list[str], int]:
     sources: list[dict[str, Any]] = []
     tool_calls: list[dict[str, Any]] = []
     limitations: list[str] = []
     errors: list[str] = []
 
-    async with ComplianceMCPClient(settings=settings) as client:
+    async with ComplianceMCPClient(
+        settings=settings, initial_request_count=initial_request_count
+    ) as client:
         for act_id in target_acts:
             res = await client.call_tool("fetch_legal_document", {"act_id": act_id, "mode": mode})
             tool_calls.append(
@@ -83,11 +86,14 @@ async def _fetch_via_mcp(
 
         if include_standards:
             st_res = await client.call_tool("get_harmonised_standards", {"act_id": "", "mode": mode})
+            any_std_fallback = bool(
+                st_res["data"] and any(st.get("fallback_used") for st in st_res["data"])
+            )
             tool_calls.append(
                 {
                     "tool_name": "get_harmonised_standards",
                     "arguments": {"act_id": "", "mode": mode},
-                    "status": st_res["status"],
+                    "status": "fallback" if any_std_fallback else st_res["status"],
                     "duration_ms": st_res["duration_ms"],
                     "detail": st_res["error"] or "Retrieved EC harmonised standard references",
                 }
@@ -218,14 +224,17 @@ def researcher_node(state: ComplianceState, settings: Settings | None = None) ->
         }
 
     try:
-        sources, calls, lims, errs, reqs = _run_async(
-            _fetch_via_mcp(target_acts, include_standards, as_of, mode, cfg)
+        sources, calls, lims, errs, total_reqs = _run_async(
+            _fetch_via_mcp(
+                target_acts, include_standards, as_of, mode, cfg, initial_request_count=prev_requests
+            )
         )
     except Exception as exc:  # noqa: BLE001
         existing_errors.append(f"MCP client error: {cfg.redact_secrets(str(exc))}")
         sources, calls, lims, errs, reqs = _fallback_direct_fetch(
             target_acts, include_standards, as_of, mode, cfg
         )
+        total_reqs = prev_requests + reqs
 
     return {
         "sources": sources,
@@ -233,5 +242,5 @@ def researcher_node(state: ComplianceState, settings: Settings | None = None) ->
         "tool_calls": existing_calls + calls,
         "errors": existing_errors + errs,
         "limitations": list(dict.fromkeys(existing_limitations + lims)),
-        "external_requests": prev_requests + reqs,
+        "external_requests": total_reqs,
     }

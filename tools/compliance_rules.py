@@ -93,8 +93,18 @@ def evaluate_legislation(
 
     role = product.role
     missing_role = role is None
+    unsupported_role = role in ("distributor", "authorized_representative")
+    missing_voltage = product.voltage_min_v is None and product.voltage_max_v is None
+    conditional_input = missing_role or unsupported_role or missing_voltage
+
     if missing_role:
         limitations.append("Economic operator role is missing (null); role-specific obligations are conditional/uncertain.")
+    elif unsupported_role:
+        limitations.append(
+            f"Role '{role}' is outside v1 primary manufacturer/importer article mapping; obligations are marked conditional/uncertain and manufacturer-only duties are not assigned."
+        )
+    if missing_voltage:
+        limitations.append("Voltage rating is missing (null); electrical compliance obligations are conditional/uncertain.")
 
     legislation_sources = [s for s in sources if s.get("source_type") == "legislation"]
     standard_sources = [s for s in sources if s.get("source_type") == "harmonised_standard"]
@@ -186,7 +196,7 @@ def evaluate_legislation(
                 )
                 continue
 
-            eff_app = "uncertain" if (lvd_app == "uncertain" or missing_role) else "yes"
+            eff_app = "uncertain" if (lvd_app == "uncertain" or conditional_input) else "yes"
             if eff_app == "yes":
                 applicable_act_ids.add(act_id)
             else:
@@ -220,7 +230,7 @@ def evaluate_legislation(
                     status="required" if eff_app == "yes" else "conditional",
                 )
             )
-            if role != "importer":
+            if role in (None, "manufacturer"):
                 ob_doc = next_ob_id()
                 obligations.append(
                     Obligation(
@@ -244,7 +254,7 @@ def evaluate_legislation(
 
         # --- EMC 2014/30/EU ---
         elif act_id == "2014/30/EU":
-            eff_app = "uncertain" if missing_role else "yes"
+            eff_app = "uncertain" if conditional_input else "yes"
             if eff_app == "yes":
                 applicable_act_ids.add(act_id)
             role_article = "Article 9" if role == "importer" else "Article 7"
@@ -299,7 +309,7 @@ def evaluate_legislation(
                 )
                 continue
 
-            eff_app = "uncertain" if missing_role else "yes"
+            eff_app = "uncertain" if conditional_input else "yes"
             if eff_app == "yes":
                 applicable_act_ids.add(act_id)
             role_article = "Article 9" if role == "importer" else "Article 7"
@@ -348,7 +358,7 @@ def evaluate_legislation(
                 )
                 continue
 
-            eff_app = "uncertain" if missing_role else "yes"
+            eff_app = "uncertain" if (conditional_input or role != "manufacturer") else "yes"
             if eff_app == "yes":
                 applicable_act_ids.add(act_id)
             art = "Article 5" if act_id == "2006/42/EC" else "Article 10"

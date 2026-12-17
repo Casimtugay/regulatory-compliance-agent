@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from contextlib import AsyncExitStack
@@ -25,18 +26,28 @@ TOOL_NAME_MAP = {
 class ComplianceMCPClient:
     """Connects to tools/mcp_server.py over stdio and enforces external request budgets."""
 
-    def __init__(self, settings: Settings | None = None) -> None:
+    def __init__(self, settings: Settings | None = None, initial_request_count: int = 0) -> None:
         self.settings = settings or get_settings()
         self._stack: AsyncExitStack | None = None
         self._session: ClientSession | None = None
-        self.request_count: int = 0
+        self.request_count: int = initial_request_count
 
     async def __aenter__(self) -> "ComplianceMCPClient":
         self._stack = AsyncExitStack()
+        env = dict(os.environ)
+        env.update(
+            {
+                "HTTP_TIMEOUT_S": str(self.settings.http_timeout_s),
+                "CACHE_DIR": str(self.settings.cache_dir),
+                "FIXTURES_DIR": str(self.settings.fixtures_dir),
+                "MAX_EXTERNAL_REQUESTS": str(self.settings.max_external_requests),
+            }
+        )
         params = StdioServerParameters(
             command=sys.executable,
             args=["-m", "tools.mcp_server"],
             cwd=str(REPO_ROOT),
+            env=env,
         )
         read_stream, write_stream = await self._stack.enter_async_context(stdio_client(params))
         self._session = await self._stack.enter_async_context(ClientSession(read_stream, write_stream))

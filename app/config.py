@@ -29,6 +29,7 @@ class Settings(BaseSettings):
 
     langchain_tracing_v2: bool = Field(default=False)
     langchain_api_key: str = Field(default="")
+    langsmith_api_key: str = Field(default="")
     langchain_project: str = Field(default="regulatory-compliance-agent")
 
     default_mode: Literal["live", "offline", "mock"] = Field(default="offline")
@@ -48,6 +49,7 @@ class Settings(BaseSettings):
             self.gemini_api_key,
             self.anthropic_api_key,
             self.langchain_api_key,
+            self.langsmith_api_key,
         ]
         return [s for s in candidates if s and len(s) >= 6]
 

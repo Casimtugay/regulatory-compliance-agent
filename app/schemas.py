@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import date, datetime, timezone
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 
 ScopeAssessment = Literal["in_scope", "out_of_scope", "incomplete"]
@@ -32,6 +32,14 @@ class ProductInput(BaseModel):
     as_of: str | None = None
     attributes: dict[str, Any] = Field(default_factory=dict)
 
+    @field_validator("as_of")
+    @classmethod
+    def validate_product_as_of(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        date.fromisoformat(v)
+        return v
+
 
 class ResearchRequest(BaseModel):
     """API and CLI input accepting free-text question and/or structured product."""
@@ -43,12 +51,27 @@ class ResearchRequest(BaseModel):
     sync: bool = False
     enable_reflection: bool = True
 
+    @field_validator("as_of")
+    @classmethod
+    def validate_request_as_of(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        date.fromisoformat(v)
+        return v
+
     @model_validator(mode="after")
     def validate_non_empty(self) -> "ResearchRequest":
         has_question = bool(self.question and self.question.strip())
+
+        def _has_value(val: Any) -> bool:
+            if val is None or val == {}:
+                return False
+            if isinstance(val, str):
+                return bool(val.strip())
+            return True
+
         has_product = self.product is not None and any(
-            v is not None and v != {} and v != ""
-            for v in self.product.model_dump().values()
+            _has_value(v) for v in self.product.model_dump().values()
         )
         if not has_question and not has_product:
             raise ValueError("Either a non-empty 'question' or 'product' must be provided.")

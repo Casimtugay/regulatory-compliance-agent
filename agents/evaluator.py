@@ -45,13 +45,17 @@ def evaluator_node(state: ComplianceState, settings: Settings | None = None) -> 
     if scope == "in_scope" and not sources:
         issues.append("No official regulatory sources retrieved for an in-scope product.")
 
+    checklist = [dict(c) for c in state.get("checklist", [])]
     if scope == "incomplete":
+        downgraded_ids: set[str] = set()
         for ob in verified_obligations:
             if ob.get("applicability") == "yes":
                 ob["applicability"] = "uncertain"
-                issues.append(
-                    f"Downgraded {ob.get('act_id')} {ob.get('article')} to 'uncertain' due to incomplete product input."
-                )
+                if ob.get("id"):
+                    downgraded_ids.add(ob["id"])
+        for item in checklist:
+            if item.get("obligation_id") in downgraded_ids and item.get("status") == "required":
+                item["status"] = "conditional"
 
     # Optional LLM reflection pass when live LLM is configured and no deterministic blocker exists
     llm_note = ""
@@ -81,6 +85,7 @@ def evaluator_node(state: ComplianceState, settings: Settings | None = None) -> 
 
     return {
         "obligations": verified_obligations,
+        "checklist": checklist,
         "limitations": list(dict.fromkeys(limitations)),
         "retry_count": retry_count + 1 if will_retry else retry_count,
         "reflection_triggered": bool(state.get("reflection_triggered", False) or will_retry),
