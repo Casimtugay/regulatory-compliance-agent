@@ -1,0 +1,24 @@
+{
+  "act_id": "2014/30/EU",
+  "celex": "32014L0030",
+  "short_name": "EMC",
+  "title": "Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030",
+  "locator": "CELEX:32014L0030",
+  "publication_date": "2014-03-29",
+  "effective_date": "2016-04-20",
+  "repeal_date": null,
+  "superseded_by": null,
+  "supersedes": ["2004/108/EC"],
+  "amendments": ["(EU) 2018/1139"],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["emc", "electromagnetic compatibility", "electrical panel", "industrial", "apparatus"],
+  "articles": {
+    "Article 2": "Applies to equipment as defined in Article 3 (apparatus and fixed installations), excluding benign equipment under Article 2(2)(d).",
+    "Article 7": "Obligations of manufacturers: design and manufacture apparatus in accordance with essential requirements in Annex I; draw up technical documentation (Annex II/III); carry out conformity assessment; draw up EU DoC and affix CE marking; retain documentation for 10 years.",
+    "Article 9": "Obligations of importers: verify manufacturer conformity assessment, technical documentation, CE marking, and traceability information; retain copy of EU DoC for 10 years.",
+    "Article 19": "Fixed installations shall be installed applying good engineering practices and respecting information on intended use of components; documentation held by responsible person."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "act_id": "2014/35/EU",
+  "celex": "32014L0035",
+  "short_name": "LVD",
+  "title": "Directive 2014/35/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of electrical equipment designed for use within certain voltage limits",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035",
+  "locator": "CELEX:32014L0035",
+  "publication_date": "2014-03-29",
+  "effective_date": "2016-04-20",
+  "repeal_date": null,
+  "superseded_by": null,
+  "supersedes": ["2006/95/EC"],
+  "amendments": [],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["low voltage", "lvd", "electrical equipment", "electrical panel", "50-1000 V AC", "75-1500 V DC", "switchgear"],
+  "articles": {
+    "Article 1": "Applies to electrical equipment designed for use with a voltage rating of between 50 and 1 000 V for alternating current and between 75 and 1 500 V for direct current, other than equipment listed in Annex II.",
+    "Article 6": "Obligations of manufacturers: ensure design and manufacture in accordance with safety objectives in Article 3 and Annex I; draw up technical documentation (Annex III); carry out conformity assessment; draw up EU declaration of conformity and affix CE marking; retain technical documentation and EU DoC for 10 years; provide identification, contact details, and safety instructions.",
+    "Article 8": "Obligations of importers: place only compliant electrical equipment on the market; verify manufacturer carried out conformity assessment, drew up technical documentation, and affixed CE marking; indicate importer name and postal address; keep copy of EU DoC for 10 years.",
+    "Article 15": "EU declaration of conformity shall state that fulfilment of safety objectives in Article 3 and Annex I has been demonstrated and follow Annex IV model structure.",
+    "Article 16": "CE marking shall be affixed visibly, legibly and indelibly to the electrical equipment or its data plate."
+  }
+}

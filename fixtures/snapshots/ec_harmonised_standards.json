@@ -1,0 +1,56 @@
+{
+  "title": "European Commission Harmonised Standards References (LVD / EMC / Machinery)",
+  "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+  "locator": "EC-Single-Market-Harmonised-Standards",
+  "origin": "verified_snapshot",
+  "standards": [
+    {
+      "standard_id": "EN IEC 61439-1",
+      "title": "Low-voltage switchgear and controlgear assemblies - Part 1: General rules",
+      "linked_act_id": "2014/35/EU",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en",
+      "locator": "OJ-LVD-EN-IEC-61439-1",
+      "voluntary": true,
+      "source_type": "harmonised_standard",
+      "access_status": "paywalled_reference_only",
+      "full_text": null,
+      "note": "Voluntary harmonised standard providing presumption of conformity; full clause text is copyrighted/paywalled (CEN/CENELEC/IEC) and is NOT fabricated."
+    },
+    {
+      "standard_id": "EN IEC 61439-2",
+      "title": "Low-voltage switchgear and controlgear assemblies - Part 2: Power switchgear and controlgear assemblies",
+      "linked_act_id": "2014/35/EU",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en",
+      "locator": "OJ-LVD-EN-IEC-61439-2",
+      "voluntary": true,
+      "source_type": "harmonised_standard",
+      "access_status": "paywalled_reference_only",
+      "full_text": null,
+      "note": "Voluntary harmonised standard for power switchgear/control panels; full text requires purchase."
+    },
+    {
+      "standard_id": "EN 60204-1",
+      "title": "Safety of machinery - Electrical equipment of machines - Part 1: General requirements",
+      "linked_act_id": "2006/42/EC",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en",
+      "locator": "OJ-MD-EN-60204-1",
+      "voluntary": true,
+      "source_type": "harmonised_standard",
+      "access_status": "paywalled_reference_only",
+      "full_text": null,
+      "note": "Voluntary harmonised standard for electrical equipment of machines; full text is paywalled."
+    },
+    {
+      "standard_id": "EN IEC 61000-6-4",
+      "title": "Electromagnetic compatibility (EMC) - Part 6-4: Generic standards - Emission standard for industrial environments",
+      "linked_act_id": "2014/30/EU",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en",
+      "locator": "OJ-EMC-EN-IEC-61000-6-4",
+      "voluntary": true,
+      "source_type": "harmonised_standard",
+      "access_status": "paywalled_reference_only",
+      "full_text": null,
+      "note": "Voluntary harmonised EMC emission standard for industrial environments; full text is paywalled."
+    }
+  ]
+}

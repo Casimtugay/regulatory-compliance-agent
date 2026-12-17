@@ -1,0 +1,21 @@
+{
+  "act_id": "2004/108/EC",
+  "celex": "32004L0108",
+  "short_name": "EMC (Repealed)",
+  "title": "Directive 2004/108/EC of the European Parliament and of the Council of 15 December 2004 relating to electromagnetic compatibility",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004L0108",
+  "locator": "CELEX:32004L0108",
+  "publication_date": "2004-12-31",
+  "effective_date": "2007-07-20",
+  "repeal_date": "2016-04-20",
+  "superseded_by": "2014/30/EU",
+  "supersedes": [],
+  "amendments": [],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["2004/108/EC", "repealed emc"],
+  "articles": {
+    "Article 1": "Repealed with effect from 20 April 2016 by Directive 2014/30/EU (Article 45)."
+  }
+}

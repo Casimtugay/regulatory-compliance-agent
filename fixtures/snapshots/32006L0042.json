@@ -1,0 +1,22 @@
+{
+  "act_id": "2006/42/EC",
+  "celex": "32006L0042",
+  "short_name": "Machinery Directive",
+  "title": "Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32006L0042",
+  "locator": "CELEX:32006L0042",
+  "publication_date": "2006-06-09",
+  "effective_date": "2009-12-29",
+  "repeal_date": "2027-01-20",
+  "superseded_by": "(EU) 2023/1230",
+  "supersedes": ["98/37/EC"],
+  "amendments": [],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["machinery", "machine", "cnc", "conveyor", "industrial control"],
+  "articles": {
+    "Article 1(2)(k)": "Excludes electrical and electronic products falling under LVD such as low-voltage switchgear and control gear when placed independently on the market.",
+    "Article 5": "Before placing machinery on the market, the manufacturer shall ensure it satisfies relevant essential health and safety requirements (Annex I), technical file is available, instructions provided, conformity assessment carried out, EC DoC drawn up, and CE marking affixed."
+  }
+}

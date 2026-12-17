@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "description": "Manifest separating verified official EUR-Lex/EC metadata snapshots from any synthetic test fixtures.",
+  "note": "No expert legal review performed; snapshots capture official EU CELEX metadata and article summaries for reproducible offline verification.",
+  "snapshots": [
+    {
+      "act_id": "2014/35/EU",
+      "celex": "32014L0035",
+      "file": "snapshots/32014L0035.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "2006/95/EC",
+      "celex": "32006L0095",
+      "file": "snapshots/32006L0095.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "2014/30/EU",
+      "celex": "32014L0030",
+      "file": "snapshots/32014L0030.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "2004/108/EC",
+      "celex": "32004L0108",
+      "file": "snapshots/32004L0108.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "2011/65/EU",
+      "celex": "32011L0065",
+      "file": "snapshots/32011L0065.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "2006/42/EC",
+      "celex": "32006L0042",
+      "file": "snapshots/32006L0042.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "(EU) 2023/1230",
+      "celex": "32023R1230",
+      "file": "snapshots/32023R1230.json",
+      "origin": "verified_snapshot",
+      "source_type": "legislation"
+    },
+    {
+      "act_id": "EC-HARMONISED-STANDARDS",
+      "celex": "EC-OJ-HS",
+      "file": "snapshots/ec_harmonised_standards.json",
+      "origin": "verified_snapshot",
+      "source_type": "harmonised_standard"
+    }
+  ]
+}

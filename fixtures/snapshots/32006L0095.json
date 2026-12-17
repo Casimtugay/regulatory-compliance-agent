@@ -1,0 +1,21 @@
+{
+  "act_id": "2006/95/EC",
+  "celex": "32006L0095",
+  "short_name": "LVD (Repealed)",
+  "title": "Directive 2006/95/EC of the European Parliament and of the Council of 12 December 2006 on the harmonisation of the laws of Member States relating to electrical equipment designed for use within certain voltage limits (codified version)",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32006L0095",
+  "locator": "CELEX:32006L0095",
+  "publication_date": "2006-12-27",
+  "effective_date": "2007-01-16",
+  "repeal_date": "2016-04-20",
+  "superseded_by": "2014/35/EU",
+  "supersedes": [],
+  "amendments": [],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["2006/95/EC", "repealed lvd", "old low voltage directive"],
+  "articles": {
+    "Article 1": "Repealed with effect from 20 April 2016 by Directive 2014/35/EU (Article 27)."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "act_id": "2011/65/EU",
+  "celex": "32011L0065",
+  "short_name": "RoHS 2",
+  "title": "Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (recast)",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065",
+  "locator": "CELEX:32011L0065",
+  "publication_date": "2011-07-01",
+  "effective_date": "2013-01-02",
+  "repeal_date": null,
+  "superseded_by": null,
+  "supersedes": ["2002/95/EC"],
+  "amendments": ["Commission Delegated Directive (EU) 2015/863 (Annex II phthalates effective 2019-07-22)"],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["rohs", "hazardous substances", "eee", "electrical equipment", "industrial", "panel"],
+  "articles": {
+    "Article 2(4)(e)": "This Directive does not apply to large-scale fixed installations.",
+    "Article 4": "EEE placed on the market shall not contain restricted substances listed in Annex II (as amended by (EU) 2015/863) above maximum concentration values.",
+    "Article 7": "Obligations of manufacturers: ensure EEE designed and manufactured per Article 4; draw up technical documentation and perform internal production control (Module A); draw up EU DoC and affix CE marking; retain documentation for 10 years.",
+    "Article 9": "Obligations of importers: place only compliant EEE on the market; verify manufacturer conformity assessment, technical documentation, and CE marking; keep register of non-conforming EEE and retain EU DoC for 10 years."
+  }
+}

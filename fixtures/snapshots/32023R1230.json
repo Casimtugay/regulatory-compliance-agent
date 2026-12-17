@@ -1,0 +1,23 @@
+{
+  "act_id": "(EU) 2023/1230",
+  "celex": "32023R1230",
+  "short_name": "Machinery Regulation",
+  "title": "Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230",
+  "locator": "CELEX:32023R1230",
+  "publication_date": "2023-06-29",
+  "effective_date": "2027-01-20",
+  "repeal_date": null,
+  "superseded_by": null,
+  "supersedes": ["2006/42/EC"],
+  "amendments": [],
+  "source_type": "legislation",
+  "access_status": "full_text",
+  "origin": "verified_snapshot",
+  "keywords": ["machinery regulation", "2023/1230", "machinery", "machine"],
+  "articles": {
+    "Article 10": "Obligations of manufacturers of machinery or related products: ensure design/construction per Annex III EHSR, draw up technical documentation, carry out conformity assessment, draw up EU DoC, affix CE marking, keep documentation for 10 years.",
+    "Article 51": "Directive 2006/42/EC is repealed with effect from 20 January 2027.",
+    "Article 54": "This Regulation shall apply from 20 January 2027."
+  }
+}
