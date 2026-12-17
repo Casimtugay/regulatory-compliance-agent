@@ -87,14 +87,17 @@ python -m app.cli --demo --mode live
 ```
 Outputs are saved to `outputs/demo_report.md`, `outputs/demo_report.json`, `outputs/demo_checklist.csv`, and `outputs/demo_run_log.json`.
 
-### 4. Run FastAPI Server
+### 4. Run FastAPI Server & Optional Streamlit UI
 ```bash
-uvicorn app.main:app --host 0.0.0.0 --port 8000
+uvicorn app.main:app --host 127.0.0.1 --port 8089
+# In a second terminal (after `pip install -e ".[ui]"`):
+streamlit run app/ui.py --server.port 8501
 ```
 Endpoints:
 - `GET /healthz` → `200` liveness check
 - `POST /research` → `202` async job (`job_id`) or `200` with `sync: true` (`400` on empty input)
 - `GET /jobs/{job_id}` → `queued | running | done | failed` + `result` (`404` on unknown ID)
+- Swagger UI: `http://127.0.0.1:8089/docs` | Streamlit UI: `http://127.0.0.1:8501`
 
 ### 5. Run with Docker
 ```bash
