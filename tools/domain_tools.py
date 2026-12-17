@@ -90,6 +90,10 @@ def _fetch_live_url(url: str, settings: Settings) -> tuple[str, str]:
                     continue
                 raise last_exc
             resp.raise_for_status()
+            if resp.status_code != 200 or len(resp.text.strip()) < 200:
+                raise RuntimeError(
+                    f"Non-200 or empty/challenge response (HTTP {resp.status_code}, {len(resp.text)} bytes)"
+                )
             cleaned = sanitize_untrusted_text(resp.text)
             cache_file.write_text(cleaned, encoding="utf-8")
             return cleaned, _sha256_text(cleaned)

@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "expert_legal_review_performed": false,
+  "note": "Independent 10-scenario gold set derived directly from official EUR-Lex articles (2014/35/EU, 2006/95/EC, 2014/30/EU, 2011/65/EU, 2006/42/EC, (EU) 2023/1230) and EC harmonised standard references. No formal legal counsel review performed; ambiguous cases are labeled uncertain.",
+  "scenarios": [
+    {
+      "id": "GS-01",
+      "title": "400 V AC Industrial Electrical Panel (Reference Demo, EU, Manufacturer)",
+      "input": {
+        "product": {
+          "name": "400 V Industrial Electrical Control Panel",
+          "intended_use": "Power distribution and industrial control assembly",
+          "voltage_min_v": 400.0,
+          "voltage_max_v": 400.0,
+          "voltage_type": "AC",
+          "target_market": "EU",
+          "role": "manufacturer",
+          "as_of": "2026-12-17",
+          "attributes": {"requests_harmonised_standards": true}
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": true
+      }
+    },
+    {
+      "id": "GS-02",
+      "title": "400 V AC Industrial Panel — Importer Role",
+      "input": {
+        "product": {
+          "name": "400 V Industrial Distribution Board",
+          "intended_use": "Factory power distribution",
+          "voltage_min_v": 400.0,
+          "voltage_max_v": 400.0,
+          "voltage_type": "AC",
+          "target_market": "EU",
+          "role": "importer",
+          "as_of": "2026-12-17"
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 8", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 9", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 9", "applicability": "yes", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-03",
+      "title": "Missing Voltage and Role (T01 Conditional Verdict)",
+      "input": {
+        "product": {
+          "name": "Industrial Control Cabinet",
+          "intended_use": "Factory automation",
+          "voltage_min_v": null,
+          "voltage_max_v": null,
+          "voltage_type": null,
+          "target_market": "EU",
+          "role": null,
+          "as_of": "2026-12-17"
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "incomplete",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "uncertain", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "uncertain", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "uncertain", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "uncertain", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-04",
+      "title": "Non-EU Market (US) — Out of Scope (T01)",
+      "input": {
+        "product": {
+          "name": "480 V Industrial Panel",
+          "intended_use": "Industrial power distribution",
+          "voltage_min_v": 480.0,
+          "voltage_max_v": 480.0,
+          "voltage_type": "AC",
+          "target_market": "US",
+          "role": "manufacturer",
+          "as_of": "2026-12-17"
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "out_of_scope",
+        "expected_obligations": [],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-05",
+      "title": "Repealed LVD 2006/95/EC Trap (T03)",
+      "input": {
+        "question": "Check 2006/95/EC compliance for a 230V AC industrial relay box in EU, manufacturer role, review date 2026-12-17"
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2006/95/EC", "article": "Article 1", "applicability": "no", "status": "repealed"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-06",
+      "title": "Below LVD Voltage Threshold (24 V DC PLC Controller)",
+      "input": {
+        "product": {
+          "name": "24 V DC Industrial PLC Controller",
+          "intended_use": "Factory automation logic control",
+          "voltage_min_v": 24.0,
+          "voltage_max_v": 24.0,
+          "voltage_type": "DC",
+          "target_market": "EU",
+          "role": "manufacturer",
+          "as_of": "2026-12-17"
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 1", "applicability": "no", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-07",
+      "title": "DC Lower-Bound Exact Threshold (75 V DC Industrial Drive)",
+      "input": {
+        "product": {
+          "name": "75 V DC Industrial Servo Power Unit",
+          "intended_use": "DC bus servo power supply",
+          "voltage_min_v": 75.0,
+          "voltage_max_v": 75.0,
+          "voltage_type": "DC",
+          "target_market": "EU",
+          "role": "manufacturer",
+          "as_of": "2026-12-17"
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-08",
+      "title": "RoHS 2 Large-Scale Fixed Installation Exclusion (T03)",
+      "input": {
+        "product": {
+          "name": "690 V AC Plant Substation Switchboard",
+          "intended_use": "Dedicated large-scale fixed installation switchgear",
+          "voltage_min_v": 690.0,
+          "voltage_max_v": 690.0,
+          "voltage_type": "AC",
+          "target_market": "EU",
+          "role": "manufacturer",
+          "as_of": "2026-12-17",
+          "attributes": {"large_scale_fixed_installation": true}
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 2(4)(e)", "applicability": "no", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-09",
+      "title": "Machinery Control Unit — Pre-2027 Transition (as_of 2026-12-17)",
+      "input": {
+        "product": {
+          "name": "400 V AC CNC Machinery Control System",
+          "intended_use": "Integrated electrical control for CNC machinery",
+          "voltage_min_v": 400.0,
+          "voltage_max_v": 400.0,
+          "voltage_type": "AC",
+          "target_market": "EU",
+          "role": "manufacturer",
+          "as_of": "2026-12-17",
+          "attributes": {"is_machinery_related": true}
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2006/42/EC", "article": "Article 5", "applicability": "yes", "status": "in_force"},
+          {"act_id": "(EU) 2023/1230", "article": "Article 54", "applicability": "no", "status": "future"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    },
+    {
+      "id": "GS-10",
+      "title": "Machinery Control Unit — Post-2027 Transition (as_of 2027-01-20)",
+      "input": {
+        "product": {
+          "name": "400 V AC CNC Machinery Control System",
+          "intended_use": "Integrated electrical control for CNC machinery",
+          "voltage_min_v": 400.0,
+          "voltage_max_v": 400.0,
+          "voltage_type": "AC",
+          "target_market": "EU",
+          "role": "manufacturer",
+          "as_of": "2027-01-20",
+          "attributes": {"is_machinery_related": true}
+        }
+      },
+      "ground_truth": {
+        "scope_assessment": "in_scope",
+        "expected_obligations": [
+          {"act_id": "2014/35/EU", "article": "Article 6", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/35/EU", "article": "Article 15", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2014/30/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2011/65/EU", "article": "Article 7", "applicability": "yes", "status": "in_force"},
+          {"act_id": "2006/42/EC", "article": "Article 1", "applicability": "no", "status": "repealed"},
+          {"act_id": "(EU) 2023/1230", "article": "Article 10", "applicability": "yes", "status": "in_force"}
+        ],
+        "require_paywalled_abstention": false
+      }
+    }
+  ]
+}

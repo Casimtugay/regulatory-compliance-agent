@@ -1,0 +1,7 @@
+req_id,requirement,test_id,test_path,gold_scenario_ids,status,evidence
+RC-01,Ürün ve yetki alanını normalize et; eksik girdileri null kaydet,T01,tests/test_rc01_normalizer.py;tests/test_rc06_graph.py,GS-01;GS-03;GS-04,PASS,5/5 normalizer tests + T01 graph test passed
+RC-02,Resmî mevzuat belgelerini bul; kimlik ve tarih bilgilerini çıkar,T02,tests/test_rc02_mcp.py,GS-01;GS-05,PASS,5/5 MCP & snapshot metadata tests passed (CELEX/URL/SHA-256)
+RC-03,Yürürlük/uygulanabilirlik durumunu tarih ve kapsamla değerlendir,T03,tests/test_rc03_rc04_rc05_compliance.py,GS-05;GS-06;GS-07;GS-08;GS-09;GS-10,PASS,Repealed 2006/95/EC; Machinery 2027-01-20; 48V/75V; RoHS exclusion passed
+RC-04,Yükümlülükleri madde bazında kanıtla; mevzuat/standart ayrımını koru,T04,tests/test_rc03_rc04_rc05_compliance.py;tests/test_eval_suite.py,GS-01;GS-02;GS-07;GS-09;GS-10,PASS,Role-specific articles + 100% source_id grounding verified
+RC-05,Belge erişimi veya kapsam belirsizliğinde çekimser kal,T05,tests/test_rc02_mcp.py;tests/test_rc03_rc04_rc05_compliance.py,GS-01;GS-03,PASS,EN IEC 61439-1 marked paywalled_reference_only; 0 fabricated clauses
+RC-06,Kaynaklı uygunluk kontrol listesi ve yapılandırılmış rapor üret,T06,tests/test_rc06_graph.py;tests/test_api.py,GS-01..GS-10,PASS,CLI (.md/.json/.csv) + FastAPI (/research /jobs /healthz) verified

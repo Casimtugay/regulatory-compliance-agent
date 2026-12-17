@@ -57,6 +57,15 @@ def test_live_timeout_falls_back_to_snapshot_with_limitation(tmp_path):
     assert "timeout" in doc["limitation"].lower()
 
 
+def test_live_eurlex_202_challenge_triggers_snapshot_fallback(tmp_path):
+    settings = Settings(cache_dir=tmp_path / "cache", http_timeout_s=1)
+    fake_resp = httpx.Response(202, text="", request=httpx.Request("GET", "https://eur-lex.europa.eu/"))
+    with patch("tools.domain_tools.httpx.get", return_value=fake_resp):
+        doc = fetch_legal_document("2014/35/EU", mode="live", settings=settings)
+    assert doc["fallback_used"] is True
+    assert "202" in doc["limitation"]
+
+
 @pytest.mark.asyncio
 async def test_mcp_stdio_roundtrip_and_budget_cap():
     settings = Settings(max_external_requests=2)

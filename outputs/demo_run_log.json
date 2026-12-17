@@ -1,7 +1,7 @@
 {
   "job_id": "cli-demo-400v-panel",
-  "started_at": "2026-12-17T12:57:55.443471+00:00",
-  "completed_at": "2026-12-17T12:57:56.781002+00:00",
+  "started_at": "2026-12-17T13:02:29.442128+00:00",
+  "completed_at": "2026-12-17T13:02:45.950579+00:00",
   "turns": 1,
   "external_requests": 7,
   "tool_calls": [
@@ -9,10 +9,10 @@
       "tool_name": "fetch_legal_document",
       "arguments": {
         "act_id": "2014/35/EU",
-        "mode": "offline"
+        "mode": "live"
       },
-      "status": "ok",
-      "duration_ms": 57.81,
+      "status": "fallback",
+      "duration_ms": 4792.14,
       "detail": "Retrieved 2014/35/EU"
     },
     {
@@ -22,17 +22,17 @@
         "as_of": "2026-12-17"
       },
       "status": "ok",
-      "duration_ms": 6.4,
+      "duration_ms": 12.31,
       "detail": "Status checked for 2014/35/EU"
     },
     {
       "tool_name": "fetch_legal_document",
       "arguments": {
         "act_id": "2014/30/EU",
-        "mode": "offline"
+        "mode": "live"
       },
-      "status": "ok",
-      "duration_ms": 7.06,
+      "status": "fallback",
+      "duration_ms": 4260.59,
       "detail": "Retrieved 2014/30/EU"
     },
     {
@@ -42,17 +42,17 @@
         "as_of": "2026-12-17"
       },
       "status": "ok",
-      "duration_ms": 4.12,
+      "duration_ms": 3.65,
       "detail": "Status checked for 2014/30/EU"
     },
     {
       "tool_name": "fetch_legal_document",
       "arguments": {
         "act_id": "2011/65/EU",
-        "mode": "offline"
+        "mode": "live"
       },
-      "status": "ok",
-      "duration_ms": 4.83,
+      "status": "fallback",
+      "duration_ms": 4375.69,
       "detail": "Retrieved 2011/65/EU"
     },
     {
@@ -62,17 +62,17 @@
         "as_of": "2026-12-17"
       },
       "status": "ok",
-      "duration_ms": 4.6,
+      "duration_ms": 11.8,
       "detail": "Status checked for 2011/65/EU"
     },
     {
       "tool_name": "get_harmonised_standards",
       "arguments": {
         "act_id": "",
-        "mode": "offline"
+        "mode": "live"
       },
       "status": "ok",
-      "duration_ms": 3.72,
+      "duration_ms": 1583.54,
       "detail": "Retrieved EC harmonised standard references"
     }
   ],

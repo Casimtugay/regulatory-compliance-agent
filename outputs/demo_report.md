@@ -4,7 +4,7 @@
 - **Target Market:** `EU`
 - **Economic Operator Role:** `manufacturer`
 - **Scope Assessment:** `in_scope`
-- **Report Status:** `partial` (mode: `offline`)
+- **Report Status:** `partial` (mode: `live`)
 
 > **Disclaimer:** This is an automated research prototype based on official EUR-Lex / European Commission references. It is not legal advice, certification, or an EU Declaration of Conformity.
 
@@ -40,18 +40,20 @@ Evaluated **400 V Industrial Electrical Control Panel** for market `EU` (role: `
 | `32014L0035` | legislation | `full_text` | `verified_snapshot` | `CELEX:32014L0035` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035 |
 | `32014L0030` | legislation | `full_text` | `verified_snapshot` | `CELEX:32014L0030` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030 |
 | `32011L0065` | legislation | `full_text` | `verified_snapshot` | `CELEX:32011L0065` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065 |
-| `EN IEC 61439-1` | harmonised_standard | `paywalled_reference_only` | `verified_snapshot` | `OJ-LVD-EN-IEC-61439-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |
-| `EN IEC 61439-2` | harmonised_standard | `paywalled_reference_only` | `verified_snapshot` | `OJ-LVD-EN-IEC-61439-2` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |
-| `EN 60204-1` | harmonised_standard | `paywalled_reference_only` | `verified_snapshot` | `OJ-MD-EN-60204-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en |
-| `EN IEC 61000-6-4` | harmonised_standard | `paywalled_reference_only` | `verified_snapshot` | `OJ-EMC-EN-IEC-61000-6-4` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en |
+| `EN IEC 61439-1` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-LVD-EN-IEC-61439-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |
+| `EN IEC 61439-2` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-LVD-EN-IEC-61439-2` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |
+| `EN 60204-1` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-MD-EN-60204-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en |
+| `EN IEC 61000-6-4` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-EMC-EN-IEC-61000-6-4` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en |
 
 ## Limitations & Abstentions
 
+- Live EUR-Lex fetch failed for 2014/35/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.
+- Live EUR-Lex fetch failed for 2014/30/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.
+- Live EUR-Lex fetch failed for 2011/65/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.
 - Standard EN IEC 61439-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
 - Standard EN IEC 61439-2 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
 - Standard EN 60204-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
 - Standard EN IEC 61000-6-4 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
-- Run executed in 'offline' mode without live EUR-Lex verification; overall status is marked 'partial'.
 
 ## Run Telemetry
 - **Job ID:** `cli-demo-400v-panel`
