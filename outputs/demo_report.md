@@ -54,6 +54,7 @@ Evaluated **400 V Industrial Electrical Control Panel** for market `EU` (role: `
 - Standard EN IEC 61439-2 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
 - Standard EN 60204-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
 - Standard EN IEC 61000-6-4 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).
+- LLM reflection note skipped due to transient error: LLM invocation failed after 2 attempts: Error calling model 'gemini-2.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
 
 ## Run Telemetry
 - **Job ID:** `cli-demo-400v-panel`

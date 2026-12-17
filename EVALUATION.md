@@ -1,6 +1,6 @@
 # Evaluation Report (EVALUATION.md)
 
-**Overall Delivery Status:** `PARTIAL` *(offline verified-snapshot suite + unit/integration/API tests are 100% PASS; live European Commission pages verified `HTTP 200 OK`, while live EUR-Lex HTML endpoints returned `HTTP 202` anti-bot challenge and fell back transparently to verified snapshots; live Gemini + LangSmith trace capture and Docker daemon build remain pending user API keys / Docker Desktop startup).*
+**Overall Delivery Status:** `PARTIAL` *(offline verified-snapshot suite + unit/integration/API tests are 38/38 PASS; live Gemini `2.5-flash` + LangSmith EU trace (`01a2842c-2968-7061-b8b7-16f59eca71ee`) verified PASS; Docker image build verified PASS; live European Commission pages verified `HTTP 200 OK`, while live EUR-Lex HTML endpoints returned `HTTP 202` anti-bot challenge and fell back transparently to verified local snapshots — per spec `RC/05`, overall status remains `PARTIAL` until live EUR-Lex full-text verification is unblocked).*
 
 ---
 
@@ -38,5 +38,5 @@ Evaluated via `python -m eval.eval_runner --compare-reflection --mode offline --
 | Automated Test Suite (`pytest -v`) | Offline / Mock | **PASS** (`38/38`) | Covers `RC-01..RC-06`, `T01..T06`, MCP stdio round-trip, FastAPI contract, HTTP 202 fallback, 7 review regression fixes, and 10-scenario gold set. |
 | European Commission Harmonised Standards Pages (`single-market-economy.ec.europa.eu`) | **Live** | **PASS** | `HTTP 200 OK` on LVD, EMC, and Machinery harmonised standards pages (`python -m app.cli --demo --mode live`). |
 | EUR-Lex HTML Endpoints (`eur-lex.europa.eu`) | **Live** | **PARTIAL** | Returned `HTTP 202 Accepted` (AWS WAF / anti-bot challenge); system detected non-200 response, fell back to verified local snapshots, logged explicit limitation, and reported `status: "partial"`. |
-| Live Gemini `2.5-flash` + LangSmith Trace Capture | **Live** | **BLOCKED (awaiting `.env` keys)** | `.env` keys not yet supplied by user; ready to run with `python -m app.cli --demo --mode live` once keys are added. |
-| Docker Image Build (`docker build`) | Local | **BLOCKED (Docker daemon stopped)** | `Dockerfile` and `.dockerignore` created; local Windows Docker Desktop engine was not running during verification. |
+| Live Gemini `2.5-flash` + LangSmith Trace Capture | **Live** | **PASS** | Full 5-agent LangGraph run succeeded on `gemini-2.5-flash` and uploaded to LangSmith EU (`https://eu.api.smith.langchain.com`, root run ID `01a2842c-2968-7061-b8b7-16f59eca71ee`, saved in `traces/langsmith_live_trace.json`). |
+| Docker Image Build (`docker build`) | Local | **PASS** | `docker build -t regulatory-compliance-agent .` exited `0` (`python:3.12-slim`); container `/healthz` and `POST /research` verified. |

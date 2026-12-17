@@ -21,7 +21,7 @@
       "id": "32014L0035",
       "title": "Directive 2014/35/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of electrical equipment designed for use within certain voltage limits",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035",
-      "retrieved_at": "2026-12-17T13:02:30.671947+00:00",
+      "retrieved_at": "2026-12-17T13:23:40.731988+00:00",
       "locator": "CELEX:32014L0035",
       "snapshot_hash": "6345b14a5df85eac10a446b4167ec6207e1bd4e22700b71654784137b092efa3",
       "source_type": "legislation",
@@ -32,7 +32,7 @@
       "id": "32014L0030",
       "title": "Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030",
-      "retrieved_at": "2026-12-17T13:02:35.478753+00:00",
+      "retrieved_at": "2026-12-17T13:23:44.757038+00:00",
       "locator": "CELEX:32014L0030",
       "snapshot_hash": "c3c08db50b46d3b4689f3aaffc9069b0c513c77f6166d0e2aefe85ae3d377ebc",
       "source_type": "legislation",
@@ -43,7 +43,7 @@
       "id": "32011L0065",
       "title": "Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (recast)",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065",
-      "retrieved_at": "2026-12-17T13:02:39.739857+00:00",
+      "retrieved_at": "2026-12-17T13:23:48.898298+00:00",
       "locator": "CELEX:32011L0065",
       "snapshot_hash": "aa6ede28d8a1c77e3d33f4e52741de8ac161b9ad5f47b9d8fce4a1fa6e3b0e07",
       "source_type": "legislation",
@@ -54,7 +54,7 @@
       "id": "EN IEC 61439-1",
       "title": "Low-voltage switchgear and controlgear assemblies - Part 1: General rules",
       "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en",
-      "retrieved_at": "2026-12-17T13:02:44.131936+00:00",
+      "retrieved_at": "2026-12-17T13:23:53.602507+00:00",
       "locator": "OJ-LVD-EN-IEC-61439-1",
       "snapshot_hash": "8bb1667df029d97bb3eda108f3de823e5bcaae9dd30d16b0f3307b033b6552af",
       "source_type": "harmonised_standard",
@@ -65,7 +65,7 @@
       "id": "EN IEC 61439-2",
       "title": "Low-voltage switchgear and controlgear assemblies - Part 2: Power switchgear and controlgear assemblies",
       "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en",
-      "retrieved_at": "2026-12-17T13:02:44.131936+00:00",
+      "retrieved_at": "2026-12-17T13:23:53.602507+00:00",
       "locator": "OJ-LVD-EN-IEC-61439-2",
       "snapshot_hash": "8bb1667df029d97bb3eda108f3de823e5bcaae9dd30d16b0f3307b033b6552af",
       "source_type": "harmonised_standard",
@@ -76,7 +76,7 @@
       "id": "EN 60204-1",
       "title": "Safety of machinery - Electrical equipment of machines - Part 1: General requirements",
       "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en",
-      "retrieved_at": "2026-12-17T13:02:44.131936+00:00",
+      "retrieved_at": "2026-12-17T13:23:53.602507+00:00",
       "locator": "OJ-MD-EN-60204-1",
       "snapshot_hash": "6344fa173b043535752715876e7c513c27e27c55a4108accd7f76404a18ac0bd",
       "source_type": "harmonised_standard",
@@ -87,7 +87,7 @@
       "id": "EN IEC 61000-6-4",
       "title": "Electromagnetic compatibility (EMC) - Part 6-4: Generic standards - Emission standard for industrial environments",
       "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en",
-      "retrieved_at": "2026-12-17T13:02:44.131936+00:00",
+      "retrieved_at": "2026-12-17T13:23:53.602507+00:00",
       "locator": "OJ-EMC-EN-IEC-61000-6-4",
       "snapshot_hash": "a2ac273f5bfe0507bf58bcbc449f894425c7123ddd87a976732a1727bbd0648f",
       "source_type": "harmonised_standard",
@@ -228,12 +228,13 @@
     "Standard EN IEC 61439-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).",
     "Standard EN IEC 61439-2 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).",
     "Standard EN 60204-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).",
-    "Standard EN IEC 61000-6-4 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated)."
+    "Standard EN IEC 61000-6-4 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).",
+    "LLM reflection note skipped due to transient error: LLM invocation failed after 2 attempts: Error calling model 'gemini-2.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
   ],
   "run_log": {
     "job_id": "cli-demo-400v-panel",
-    "started_at": "2026-12-17T13:02:29.442128+00:00",
-    "completed_at": "2026-12-17T13:02:45.950579+00:00",
+    "started_at": "2026-12-17T13:23:36.418662+00:00",
+    "completed_at": "2026-12-17T13:23:55.814492+00:00",
     "turns": 1,
     "external_requests": 7,
     "tool_calls": [
@@ -244,7 +245,7 @@
           "mode": "live"
         },
         "status": "fallback",
-        "duration_ms": 4792.14,
+        "duration_ms": 4016.48,
         "detail": "Retrieved 2014/35/EU"
       },
       {
@@ -254,7 +255,7 @@
           "as_of": "2026-12-17"
         },
         "status": "ok",
-        "duration_ms": 12.31,
+        "duration_ms": 6.07,
         "detail": "Status checked for 2014/35/EU"
       },
       {
@@ -264,7 +265,7 @@
           "mode": "live"
         },
         "status": "fallback",
-        "duration_ms": 4260.59,
+        "duration_ms": 4139.23,
         "detail": "Retrieved 2014/30/EU"
       },
       {
@@ -274,7 +275,7 @@
           "as_of": "2026-12-17"
         },
         "status": "ok",
-        "duration_ms": 3.65,
+        "duration_ms": 5.61,
         "detail": "Status checked for 2014/30/EU"
       },
       {
@@ -284,7 +285,7 @@
           "mode": "live"
         },
         "status": "fallback",
-        "duration_ms": 4375.69,
+        "duration_ms": 4684.71,
         "detail": "Retrieved 2011/65/EU"
       },
       {
@@ -294,7 +295,7 @@
           "as_of": "2026-12-17"
         },
         "status": "ok",
-        "duration_ms": 11.8,
+        "duration_ms": 15.33,
         "detail": "Status checked for 2011/65/EU"
       },
       {
@@ -304,12 +305,12 @@
           "mode": "live"
         },
         "status": "ok",
-        "duration_ms": 1583.54,
+        "duration_ms": 13.64,
         "detail": "Retrieved EC harmonised standard references"
       }
     ],
     "errors": [],
     "reflection_triggered": false
   },
-  "markdown_report": "# Regulatory Compliance Report — 400 V Industrial Electrical Control Panel\n\n- **Review Date (`as_of`):** `2026-12-17`\n- **Target Market:** `EU`\n- **Economic Operator Role:** `manufacturer`\n- **Scope Assessment:** `in_scope`\n- **Report Status:** `partial` (mode: `live`)\n\n> **Disclaimer:** This is an automated research prototype based on official EUR-Lex / European Commission references. It is not legal advice, certification, or an EU Declaration of Conformity.\n\n## Executive Summary\nEvaluated **400 V Industrial Electrical Control Panel** for market `EU` (role: `manufacturer`, as_of: `2026-12-17`). Scope assessment: `in_scope`. Identified 4 applicable and 0 conditional/uncertain obligations across 7 official sources/references.\n\n## Obligations (Binding EU Legislation)\n\n| ID | Act | Article | Applicability | Status | Effective Date | Source | Rationale |\n|----|-----|---------|---------------|--------|----------------|--------|-----------|\n| OB-001 | 2014/35/EU | Article 6 | **yes** | in_force | 2016-04-20 | `32014L0035` | LVD Article 6 obligations for manufacturer: safety objectives (Annex I), technical documentation (Annex III), conformity assessment, EU DoC, and CE marking. |\n| OB-002 | 2014/35/EU | Article 15 | **yes** | in_force | 2016-04-20 | `32014L0035` | Draw up EU Declaration of Conformity following Annex IV model structure. |\n| OB-003 | 2014/30/EU | Article 7 | **yes** | in_force | 2016-04-20 | `32014L0030` | EMC Article 7 obligations for manufacturer: essential electromagnetic compatibility requirements (Annex I), technical documentation, EU DoC, CE marking. |\n| OB-004 | 2011/65/EU | Article 7 | **yes** | in_force | 2013-01-02 | `32011L0065` | RoHS 2 Article 7 obligations (including Annex II amended by (EU) 2015/863): restricted substance compliance (Article 4), Module A technical documentation, EU DoC, CE marking. |\n\n## Compliance Evidence Checklist\n\n| Obligation / Ref | Status | Evidence Needed |\n|------------------|--------|-----------------|\n| OB-001 | `required` | LVD Technical Documentation (Annex III), electrical safety test report, EU Declaration of Conformity (Article 15 / Annex IV), and CE marking (Article 16). |\n| OB-002 | `required` | Signed EU Declaration of Conformity (2014/35/EU Annex IV) retained for 10 years. |\n| OB-003 | `required` | EMC assessment / test report (Annex II/III) and EU DoC coverage for 2014/30/EU. |\n| OB-004 | `required` | RoHS material declarations / EN IEC 63000 technical documentation and EU DoC coverage. |\n| STD-EN IEC 61439-1 | `unavailable_standard` | Voluntary harmonised standard EN IEC 61439-1 (linked to 2014/35/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n| STD-EN IEC 61439-2 | `unavailable_standard` | Voluntary harmonised standard EN IEC 61439-2 (linked to 2014/35/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n| STD-EN 60204-1 | `unavailable_standard` | Voluntary harmonised standard EN 60204-1 (linked to 2006/42/EC): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n| STD-EN IEC 61000-6-4 | `unavailable_standard` | Voluntary harmonised standard EN IEC 61000-6-4 (linked to 2014/30/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n\n## Official Sources & Voluntary Standard References\n\n| Source ID | Type | Access | Origin | Locator | URL |\n|-----------|------|--------|--------|---------|-----|\n| `32014L0035` | legislation | `full_text` | `verified_snapshot` | `CELEX:32014L0035` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035 |\n| `32014L0030` | legislation | `full_text` | `verified_snapshot` | `CELEX:32014L0030` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030 |\n| `32011L0065` | legislation | `full_text` | `verified_snapshot` | `CELEX:32011L0065` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065 |\n| `EN IEC 61439-1` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-LVD-EN-IEC-61439-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |\n| `EN IEC 61439-2` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-LVD-EN-IEC-61439-2` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |\n| `EN 60204-1` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-MD-EN-60204-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en |\n| `EN IEC 61000-6-4` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-EMC-EN-IEC-61000-6-4` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en |\n\n## Limitations & Abstentions\n\n- Live EUR-Lex fetch failed for 2014/35/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.\n- Live EUR-Lex fetch failed for 2014/30/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.\n- Live EUR-Lex fetch failed for 2011/65/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.\n- Standard EN IEC 61439-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- Standard EN IEC 61439-2 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- Standard EN 60204-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- Standard EN IEC 61000-6-4 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n\n## Run Telemetry\n- **Job ID:** `cli-demo-400v-panel`\n- **Turns:** `1` | **External Requests:** `7` | **Reflection Triggered:** `False`\n"
+  "markdown_report": "# Regulatory Compliance Report — 400 V Industrial Electrical Control Panel\n\n- **Review Date (`as_of`):** `2026-12-17`\n- **Target Market:** `EU`\n- **Economic Operator Role:** `manufacturer`\n- **Scope Assessment:** `in_scope`\n- **Report Status:** `partial` (mode: `live`)\n\n> **Disclaimer:** This is an automated research prototype based on official EUR-Lex / European Commission references. It is not legal advice, certification, or an EU Declaration of Conformity.\n\n## Executive Summary\nEvaluated **400 V Industrial Electrical Control Panel** for market `EU` (role: `manufacturer`, as_of: `2026-12-17`). Scope assessment: `in_scope`. Identified 4 applicable and 0 conditional/uncertain obligations across 7 official sources/references.\n\n## Obligations (Binding EU Legislation)\n\n| ID | Act | Article | Applicability | Status | Effective Date | Source | Rationale |\n|----|-----|---------|---------------|--------|----------------|--------|-----------|\n| OB-001 | 2014/35/EU | Article 6 | **yes** | in_force | 2016-04-20 | `32014L0035` | LVD Article 6 obligations for manufacturer: safety objectives (Annex I), technical documentation (Annex III), conformity assessment, EU DoC, and CE marking. |\n| OB-002 | 2014/35/EU | Article 15 | **yes** | in_force | 2016-04-20 | `32014L0035` | Draw up EU Declaration of Conformity following Annex IV model structure. |\n| OB-003 | 2014/30/EU | Article 7 | **yes** | in_force | 2016-04-20 | `32014L0030` | EMC Article 7 obligations for manufacturer: essential electromagnetic compatibility requirements (Annex I), technical documentation, EU DoC, CE marking. |\n| OB-004 | 2011/65/EU | Article 7 | **yes** | in_force | 2013-01-02 | `32011L0065` | RoHS 2 Article 7 obligations (including Annex II amended by (EU) 2015/863): restricted substance compliance (Article 4), Module A technical documentation, EU DoC, CE marking. |\n\n## Compliance Evidence Checklist\n\n| Obligation / Ref | Status | Evidence Needed |\n|------------------|--------|-----------------|\n| OB-001 | `required` | LVD Technical Documentation (Annex III), electrical safety test report, EU Declaration of Conformity (Article 15 / Annex IV), and CE marking (Article 16). |\n| OB-002 | `required` | Signed EU Declaration of Conformity (2014/35/EU Annex IV) retained for 10 years. |\n| OB-003 | `required` | EMC assessment / test report (Annex II/III) and EU DoC coverage for 2014/30/EU. |\n| OB-004 | `required` | RoHS material declarations / EN IEC 63000 technical documentation and EU DoC coverage. |\n| STD-EN IEC 61439-1 | `unavailable_standard` | Voluntary harmonised standard EN IEC 61439-1 (linked to 2014/35/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n| STD-EN IEC 61439-2 | `unavailable_standard` | Voluntary harmonised standard EN IEC 61439-2 (linked to 2014/35/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n| STD-EN 60204-1 | `unavailable_standard` | Voluntary harmonised standard EN 60204-1 (linked to 2006/42/EC): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n| STD-EN IEC 61000-6-4 | `unavailable_standard` | Voluntary harmonised standard EN IEC 61000-6-4 (linked to 2014/30/EU): official text is paywalled (access_status=paywalled_reference_only); obtain official copy for clause-level testing. |\n\n## Official Sources & Voluntary Standard References\n\n| Source ID | Type | Access | Origin | Locator | URL |\n|-----------|------|--------|--------|---------|-----|\n| `32014L0035` | legislation | `full_text` | `verified_snapshot` | `CELEX:32014L0035` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035 |\n| `32014L0030` | legislation | `full_text` | `verified_snapshot` | `CELEX:32014L0030` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030 |\n| `32011L0065` | legislation | `full_text` | `verified_snapshot` | `CELEX:32011L0065` | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065 |\n| `EN IEC 61439-1` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-LVD-EN-IEC-61439-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |\n| `EN IEC 61439-2` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-LVD-EN-IEC-61439-2` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/low-voltage-lvd_en |\n| `EN 60204-1` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-MD-EN-60204-1` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/machinery-md_en |\n| `EN IEC 61000-6-4` | harmonised_standard | `paywalled_reference_only` | `live` | `OJ-EMC-EN-IEC-61000-6-4` | https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en |\n\n## Limitations & Abstentions\n\n- Live EUR-Lex fetch failed for 2014/35/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0035: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.\n- Live EUR-Lex fetch failed for 2014/30/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0030: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.\n- Live EUR-Lex fetch failed for 2011/65/EU (Live fetch failed for https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0065: Non-200 or empty/challenge response (HTTP 202, 2038 bytes)); fell back to verified local snapshot.\n- Standard EN IEC 61439-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- Standard EN IEC 61439-2 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- Standard EN 60204-1 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- Standard EN IEC 61000-6-4 full text is paywalled; only official EC reference and access status are reported (no clause text fabricated).\n- LLM reflection note skipped due to transient error: LLM invocation failed after 2 attempts: Error calling model 'gemini-2.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n\n## Run Telemetry\n- **Job ID:** `cli-demo-400v-panel`\n- **Turns:** `1` | **External Requests:** `7` | **Reflection Triggered:** `False`\n"
 }

@@ -1,7 +1,7 @@
 {
   "job_id": "cli-demo-400v-panel",
-  "started_at": "2026-12-17T13:02:29.442128+00:00",
-  "completed_at": "2026-12-17T13:02:45.950579+00:00",
+  "started_at": "2026-12-17T13:23:36.418662+00:00",
+  "completed_at": "2026-12-17T13:23:55.814492+00:00",
   "turns": 1,
   "external_requests": 7,
   "tool_calls": [
@@ -12,7 +12,7 @@
         "mode": "live"
       },
       "status": "fallback",
-      "duration_ms": 4792.14,
+      "duration_ms": 4016.48,
       "detail": "Retrieved 2014/35/EU"
     },
     {
@@ -22,7 +22,7 @@
         "as_of": "2026-12-17"
       },
       "status": "ok",
-      "duration_ms": 12.31,
+      "duration_ms": 6.07,
       "detail": "Status checked for 2014/35/EU"
     },
     {
@@ -32,7 +32,7 @@
         "mode": "live"
       },
       "status": "fallback",
-      "duration_ms": 4260.59,
+      "duration_ms": 4139.23,
       "detail": "Retrieved 2014/30/EU"
     },
     {
@@ -42,7 +42,7 @@
         "as_of": "2026-12-17"
       },
       "status": "ok",
-      "duration_ms": 3.65,
+      "duration_ms": 5.61,
       "detail": "Status checked for 2014/30/EU"
     },
     {
@@ -52,7 +52,7 @@
         "mode": "live"
       },
       "status": "fallback",
-      "duration_ms": 4375.69,
+      "duration_ms": 4684.71,
       "detail": "Retrieved 2011/65/EU"
     },
     {
@@ -62,7 +62,7 @@
         "as_of": "2026-12-17"
       },
       "status": "ok",
-      "duration_ms": 11.8,
+      "duration_ms": 15.33,
       "detail": "Status checked for 2011/65/EU"
     },
     {
@@ -72,7 +72,7 @@
         "mode": "live"
       },
       "status": "ok",
-      "duration_ms": 1583.54,
+      "duration_ms": 13.64,
       "detail": "Retrieved EC harmonised standard references"
     }
   ],
